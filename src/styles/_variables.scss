@@ -1,0 +1,85 @@
+/* ==========================================================================
+   Typography
+========================================================================== */
+$font-family: 'Play', sans-serif;
+$font-weight-regular: 400; // Обычный вес шрифта
+$font-weight-bold: 700; // Жирный вес шрифта
+
+$font-size-xs: 11px; // Очень мелкий текст (плейсхолдеры)
+$font-size-sm: 18px; // Мелкий текст (мета-информация)
+$font-size-base: 24px; // Основной текст (заголовки, описания)
+$font-size-md: 40px; // Средние заголовки
+$font-size-lg: 48px; // Крупные заголовки
+$line-height-base: 133%; // Базовая высота строки (из .button-with-text)
+
+$font-style-italic: italic; // Курсив (для .original-title, .no-data-message)
+
+/* ==========================================================================
+      Colors
+========================================================================== */
+$white-color: #fff; // Основной белый
+$translucent-white-color: rgba($white-color, 0.7); // Мета-информация
+$translucent-white-color-50: rgba($white-color, 0.5); // Input, placeholder
+$translucent-white-color-80: rgba($white-color, 0.8); // Границы, .search-status
+$translucent-white-color-33: rgba($white-color, 0.33); // Тень .top-movies__item
+$translucent-white-color-10: rgba(
+  $white-color,
+  0.1
+); // Разделитель .search-result-item
+
+$dark-gray-color: #333; // Фон .button-with-icon
+$dark-gray-alt-color: #393b3c; // Фон .button-with-text, .search-wrapper, .movie-poster
+$dark-gray-placeholder: #2a2c2d; // Фон .poster-placeholder
+$black-genre-color: #0a0b0b; // Фон .genre-card
+$gray-hover-color: #5b5f61; // Фон .search-result-item:hover
+
+$blue-hover-color: #67a5eb; // Фон и граница при hover (кнопки)
+$gray-blue-focus-color: #45526e; // Фон при focus (кнопки)
+$translucent-black-border: rgba(0, 0, 0, 0.4); // Границы кнопок
+$purple-accent-color: #dc5dfc; // Граница при hover .menu-item
+$light-purple-focus-color: #b4a9ff; // Цвет текста при focus .menu-item
+$purple-number-color: #6a5dc2; // .movie-number
+$red-error-color: #c82020; // Ошибки и низкий рейтинг
+$rating-high-color: #a59400; // Рейтинг >8.0
+$rating-good-color: #308e21; // Рейтинг 7.0-7.9
+$rating-medium-color: #777; // Рейтинг 6.0-6.9
+
+$black-base: #000;
+$dark-gray-translucent: rgba(39, 36, 36, 0.4);
+$blue-translucent: rgba(39, 135, 245, 0.4);
+$purple-translucent: rgba(163, 147, 245, 0.4);
+$black-translucent-40: rgba(0, 0, 0, 0.4);
+
+/* ==========================================================================
+      Spacing
+========================================================================== */
+$spacing-xs: 8px; // Очень маленькие отступы (gap в .header-container, padding иконок)
+$spacing-sm: 12px; // Маленькие отступы (gap в .movie-actions, .search-result-content)
+$spacing-md: 16px; // Средние отступы (gap в .movie-meta, padding в кнопках)
+$spacing-base: 24px; // Базовые отступы (gap в .social-buttons, padding в .app)
+$spacing-lg: 40px; // Большие отступы (margin-bottom в .movie-card, column-gap в grid)
+$spacing-xl: 60px; // Очень большие отступы (margin-bottom в .movie-description, row-gap в grid)
+$spacing-xxl: 64px; // Экстра большие отступы (margin-bottom в .top-movies__title)
+$spacing-xxxl: 80px; // Максимальные горизонтальные отступы (padding в контейнерах)
+$spacing-xxxxl: 120px; // Огромные отступы (margin-bottom в .top-movies)
+
+$border-width-base: 1px; // Повторяющаяся толщина границы
+$padding-aspect-ratio: 150%; // .genre-image-wrapper (соотношение 2:3)
+$max-width-container: 1440px; // Максимальная ширина контейнера (.app)
+
+/* ==========================================================================
+      Effects
+========================================================================== */
+$border-radius-xs: 4px; // Очень маленькое скругление (.search-poster)
+$border-radius-small: 8px; // Маленькое скругление (.social-button, .search-wrapper)
+$border-radius-rating: 12px; // Скругление рейтинга и карточек жанров
+$border-radius-md: 16px; // Среднее скругление (.movie-poster, .top-movies__item)
+$border-radius-button: 28px; // Большое скругление кнопок
+$border-radius-circle: 50px; // Круглое скругление (.movie-number)
+
+$transition-base: all 0.2s ease; // Базовый переход (кнопки)
+$transition-bg: background-color 0.2s; // Переход фона (.search-result-item)
+$transition-transform: transform 0.2s; // Переход трансформации (.top-movies__item)
+
+$shadow-base: 0 4px 6px rgba(0, 0, 0, 0.1); // Тень (.search-results)
+$shadow-glow: 0 0 80px 0 $translucent-white-color-33; // Свечение (.top-movies__item)
